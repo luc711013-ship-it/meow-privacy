@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技術支援與常見問題｜你在喵什麼：AI 貓語與行為翻譯所</title>
+  <meta name="description" content="你在喵什麼（WhatAreYouMeow）iOS App 官方支援頁、常見問題 FAQ、Pro 訂閱管理與客服聯絡方式。" />
+  <style>
+    :root {
+      --teal: #0d766c;
+      --teal-deep: #074640;
+      --teal-soft: #e6f4f2;
+      --amber: #f28e26;
+      --amber-soft: #fff3e4;
+      --bg: #f4f7f6;
+      --card: #ffffff;
+      --text: #182322;
+      --muted: #586968;
+      --border: #dfe8e6;
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--teal-deep) 0%, var(--teal) 100%);
+      color: #ffffff;
+      padding: 48px 20px 56px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffebd0;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 4.5vw, 36px);
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      margin: 0 auto 24px;
+      max-width: 580px;
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+
+    .btn-primary {
+      background: var(--amber);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+
+    main {
+      max-width: 820px;
+      margin: -24px auto 48px;
+      padding: 0 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 6px 24px rgba(7, 70, 64, 0.05);
+    }
+
+    .card h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+      color: var(--teal-deep);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .contact-box {
+      background: var(--teal-soft);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+
+    .contact-box strong {
+      display: block;
+      font-size: 13px;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+
+    .contact-box a {
+      color: var(--teal-deep);
+      font-weight: 700;
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .contact-box p {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    details {
+      border-top: 1px solid var(--border);
+      padding: 14px 0;
+    }
+
+    details:first-of-type {
+      border-top: none;
+      padding-top: 4px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "＋";
+      color: var(--teal);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    details[open] summary::after { content: "－"; }
+
+    details p {
+      margin: 10px 0 2px;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    .notice {
+      background: var(--amber-soft);
+      border: 1px solid rgba(242, 142, 38, 0.35);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 18px;
+    }
+
+    .notice h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: #a85408;
+    }
+
+    .notice p {
+      margin: 0;
+      font-size: 14px;
+      color: #6b4b28;
+    }
+
+    footer {
+      text-align: center;
+      padding: 12px 18px 40px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      color: var(--teal);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="badge">官方技術支援中心</div>
+      <h1>你在喵什麼：AI 貓語與行為翻譯所</h1>
+      <p>使用上遇到任何問題、訂閱管理疑問或功能建議，我們都很樂意協助你與家中主子！</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:luc711013@gmail.com?subject=%5B%E4%BD%A0%E5%9C%A8%E5%96%B5%E4%BB%80%E9%BA%BC%5D%20%E6%8A%80%E8%A1%93%E6%94%AF%E6%8F%B4%E8%88%87%E5%9B%9E%E5%A0%B1">
+          聯絡客服信箱
+        </a>
+        <a class="btn btn-ghost" href="https://luc711013-ship-it.github.io/meow-privacy/">
+          檢視隱私權政策
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>聯絡我們</h2>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <strong>客服電子郵件</strong>
+          <a href="mailto:luc711013@gmail.com">luc711013@gmail.com</a>
+          <p>一般將於 1～2 個工作天內回覆您。</p>
+        </div>
+        <div class="contact-box">
+          <strong>加速排查小技巧</strong>
+          <p style="margin-top:0;color:var(--text);font-weight:600;">複製環境資訊隨信附上</p>
+          <p>可至 App「貓咪檔案庫 → 設定與備份 → 複製環境資訊」，貼在信件中即可快速定位版本問題。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>常見問題 FAQ</h2>
+
+      <details open>
+        <summary>需要註冊或登入帳號才能使用嗎？</summary>
+        <p>不需要。「你在喵什麼」採本機優先設計，免註冊、免登入即可建立貓咪檔案並開始分析；若希望在多台 Apple 裝置間同步資料，可於「設定與備份」開啟 iCloud 同步。</p>
+      </details>
+
+      <details>
+        <summary>免費版與「你在喵什麼 Pro」方案有什麼差別？</summary>
+        <p>本機貓咪檔案庫與日常紀錄永久免費；新下載即贈 3 次旗艦深度分析體驗，體驗完畢後仍享每日免費標準分析額度（單貓 15 秒以內）。升級「你在喵什麼 Pro」（月訂／年訂）可享完全無廣告體驗、每月 60 次旗艦深度分析、最長 30 秒片段、多貓相處評分與調解計畫、健康情緒雷達、A4 看診摘要 PDF 與無限專屬貓語詞典；另提供單次買斷、永久有效的「10 次旗艦分析補充包」。</p>
+      </details>
+
+      <details>
+        <summary>如何取消、變更訂閱，或在新手機恢復購買？</summary>
+        <p>訂閱透過 Apple App Store 扣款與管理。若需取消或變更方案，請前往 iPhone「設定 → Apple 帳號 → 訂閱項目 → 你在喵什麼」操作（建議於續訂日前至少 24 小時取消）。更換裝置或重新安裝後，可於 App 內「設定與備份 → 你在喵什麼 Pro → 恢復已購買的訂閱」一鍵同步權益。</p>
+      </details>
+
+      <details>
+        <summary>如何讓 AI 更準確翻譯我家貓咪或分辨多隻貓？</summary>
+        <p>建議在光線充足處拍攝貓咪臉部、耳朵與尾巴動作，並於「貓咪檔案庫」補齊品種、花色特徵與側面／背影參考照；此外，善用「專屬貓語詞典」記錄主子平常的特殊暗號，以及在報告下方給予準確度回饋，AI 會越來越懂你家的貓。</p>
+      </details>
+
+      <details>
+        <summary>如何備份、匯出或清理佔用的儲存空間？</summary>
+        <p>請前往「貓咪檔案庫 → 設定與備份」，可隨時匯出或還原完整 JSON 備份檔，也可自訂本機影音保留期限（7／14／30 天）或一鍵清理暫存影音檔（清理影音不會刪除文字分析報告與統計紀錄）。</p>
+      </details>
+
+      <details>
+        <summary>若遇到無法分析、扣款異常或退費需求怎麼處理？</summary>
+        <p>若因網路中斷或系統異常導致分析失敗，系統會自動退回該次額度。若您遇到內購驗證延遲，請先嘗試點選「恢復已購買的訂閱」；如需申請 App Store 退款，請至 <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener" style="color:var(--teal);font-weight:600;">Apple 回報問題頁面</a> 辦理，或隨時來信 <a href="mailto:luc711013@gmail.com" style="color:var(--teal);font-weight:600;">luc711013@gmail.com</a> 由我們協助您。</p>
+      </details>
+    </section>
+
+    <section class="notice">
+      <h3>居家日常照護與非醫療診斷聲明</h3>
+      <p>「你在喵什麼」所提供之 AI 行為翻譯、不適表情提醒、健康情緒雷達與看診摘要 PDF，皆僅供日常居家照護觀察與就醫溝通輔助參考，<strong>不能取代專業獸醫師之臨床診斷與治療</strong>。若貓咪出現持續精神萎靡、拒食、呼吸急促、排泄困難或明顯疼痛異常，請務必盡速帶往動物醫院就診。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="https://luc711013-ship-it.github.io/meow-privacy/">隱私權政策</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用條款 (Apple 標準 EULA)</a>
+      <a href="https://apps.apple.com/tw/app/id6850747899" target="_blank" rel="noopener">App Store 商店頁</a>
+    </div>
+    <div>© 2026 你在喵什麼 WhatAreYouMeow · 客服信箱：luc711013@gmail.com</div>
+  </footer>
+</body>
+</html>
